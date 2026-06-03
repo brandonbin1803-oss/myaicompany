@@ -1,0 +1,14 @@
+[build]
+env = 'nix'
+ignore = [
+  "node_modules",
+  "\.git",
+  "__pycache__"
+]
+
+[run]
+command = "python launcher.py"
+env = {
+  'HERMES_HOME': './hermes-home',
+  'OPENROUTER_API_KEY': { secrets.OPENROUTER_API_KEY }
+}
